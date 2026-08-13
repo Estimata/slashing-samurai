@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://c13iyixo8hi7y"]
+
+[ext_resource type="Script" uid="uid://tmugcn0ubaib" path="res://scripts/bgm.gd" id="1_48mr8"]
+[ext_resource type="AudioStream" uid="uid://b0gdpm2o8qw8f" path="res://assets/bgm/rpg_bt009.ogg" id="2_dg162"]
+[ext_resource type="AudioStream" uid="uid://cm1361o5eu413" path="res://assets/bgm/rpg_bt010.ogg" id="3_0ebda"]
+[ext_resource type="AudioStream" uid="uid://cp7xh1jkoa1le" path="res://assets/bgm/rpg_bt005.ogg" id="4_y8o4f"]
+
+[node name="BGM" type="Node" unique_id=1601067630]
+script = ExtResource("1_48mr8")
+bgm_pool = Array[AudioStream]([ExtResource("2_dg162"), ExtResource("3_0ebda"), ExtResource("4_y8o4f")])
+
+[node name="AudioStreamerA" type="AudioStreamPlayer" parent="." unique_id=1347106868]
+
+[node name="AudioStreamerB" type="AudioStreamPlayer" parent="." unique_id=1019905055]

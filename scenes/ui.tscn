@@ -1,0 +1,122 @@
+[gd_scene format=3 uid="uid://cqfi72o5uf5sv"]
+
+[ext_resource type="Script" uid="uid://cu5eo8gdxn6vq" path="res://scripts/battle_gui.gd" id="1_nt7q6"]
+[ext_resource type="Theme" uid="uid://dryy6atotjwva" path="res://assets/themes/basic_theme.tres" id="1_yev5y"]
+[ext_resource type="Texture2D" uid="uid://bda0xshqjhmic" path="res://assets/ui/freefantasy.png" id="3_gdt2y"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wm3ai"]
+atlas = ExtResource("3_gdt2y")
+region = Rect2(0, 176, 16, 16)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8dubc"]
+bg_color = Color(0.5647059, 0.33333334, 0.2509804, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[node name="UI" type="Control" unique_id=341931501]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_yev5y")
+script = ExtResource("1_nt7q6")
+
+[node name="AttackCooldownBar" type="ProgressBar" parent="." unique_id=365219876]
+unique_name_in_owner = true
+layout_mode = 1
+offset_left = 24.0
+offset_top = 24.0
+offset_right = 152.0
+offset_bottom = 51.0
+max_value = 1.0
+fill_mode = 1
+show_percentage = false
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=1640063253]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -14.0
+offset_top = 24.0
+offset_right = 14.0
+offset_bottom = 47.0
+grow_horizontal = 2
+text = "000"
+
+[node name="PauseButton" type="TextureButton" parent="." unique_id=105793704]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -64.0
+offset_top = 32.0
+offset_right = -32.0
+offset_bottom = 64.0
+grow_horizontal = 0
+texture_normal = SubResource("AtlasTexture_wm3ai")
+stretch_mode = 0
+
+[node name="PausePanel" type="PanelContainer" parent="." unique_id=1139038342]
+unique_name_in_owner = true
+process_mode = 3
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -239.5
+offset_top = -78.5
+offset_right = 239.5
+offset_bottom = 78.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_8dubc")
+
+[node name="MarginContainer" type="MarginContainer" parent="PausePanel" unique_id=716499323]
+layout_mode = 2
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 32
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 16
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PausePanel/MarginContainer" unique_id=1135814239]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Label" type="Label" parent="PausePanel/MarginContainer/VBoxContainer" unique_id=596842534]
+layout_mode = 2
+text = "ready_anytime"
+horizontal_alignment = 1
+
+[node name="Control" type="Control" parent="PausePanel/MarginContainer/VBoxContainer" unique_id=1437061100]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="PausePanel/MarginContainer/VBoxContainer" unique_id=169601819]
+custom_minimum_size = Vector2(0, 56)
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="ResumeButton" type="Button" parent="PausePanel/MarginContainer/VBoxContainer/HBoxContainer" unique_id=163633111]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "resume"
+
+[node name="QuitButton" type="Button" parent="PausePanel/MarginContainer/VBoxContainer/HBoxContainer" unique_id=924422696]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "main_menu"
+
+[connection signal="button_up" from="PauseButton" to="." method="_on_pause_button_button_up"]
+[connection signal="button_up" from="PausePanel/MarginContainer/VBoxContainer/HBoxContainer/ResumeButton" to="." method="_on_resume_button_button_up"]
+[connection signal="button_up" from="PausePanel/MarginContainer/VBoxContainer/HBoxContainer/QuitButton" to="." method="_on_quit_button_button_up"]

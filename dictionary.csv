@@ -1,0 +1,55 @@
+key,eng,id
+title,Samurai Slashing,Tebasan Samurai
+subtitle,Mungkidi Challenge,Tantangan Mungkidi
+play,Play,Mulai
+roaming,Roaming,Berkeliaran
+quit,Quit,Keluar
+error,Error,Terjadi kesalahan
+name_existed,Player Name Already Exists,Nama player sudah ada
+network_error,Network Error,Kesalahan koneksi
+create,Create,Buat
+loading,Loading,Memuat
+name_required,Name is required,Nama harus diisi
+name_too_short,Name is too short,Nama terlalu pendek
+bark_required,Short message is required,Pesan singkat harus diisi
+dialogue_required,Message is required,Pesan harus diisi
+name,Name,Nama
+bark,Short Message,Pesan singkat
+dialogue,Message,Pesan
+cancel,Cancel,Batal
+is_cat,Are you a cat?,Apakah kamu seekor kucing?
+max_char_20,Max. 20 characters,Maks. 20 karakter
+max_char_60,Max. 60 characters,Maks. 60 karakter
+max_char_200,Max. 200 characters,Maks. 200 karakter
+return,Return,Kembali
+find,Find,Cari
+searching,Searching,Mencari
+yes,Yes,Ya
+no,No,Tidak
+go,Go,Pergi
+player_name,Player Name,Nama player
+destination,Destination,Tujuan
+no_destination,No destination,Tidak ada tujuan
+must_number,Must be a number,Harus berupa angka
+negative_not_allowed,Negative values are not allowed,Tidak boleh negatif
+too_far,Too far,Terlalu jauh
+already_here,Already here,Sudah di sini
+player_not_found,Player not found,Player tidak ditemukan
+too_short,Too short,Terlalu pendek
+too_slow,Too slow,Terlalu lambat
+cooldown,Cooldown,Masih cooldown
+are_you_sure,Are You Sure?,Apakah Kamu Yakin?
+position,Position,Posisi
+try_again_later,Try Again Later,Coba Lagi Nanti
+lol,lol,lol
+mungkidi_handsome,Mungkidi Handsome,Mungkidi Ganteng
+easy_challenge,Easy Challenge,Tantangan Mudah
+leave_message,Drop a Message,Tinggalkan Pesan
+rofl,rofl,rofl
+tasty_whiskas,Yummy Whiskas,Wiskas Enak
+hhh,hhh,hhh
+roaming_15k,15K Roaming,15K Berkeliaran
+progress_reset,Progress Will Be Gone,Progres Akan Hilang
+resume,Resume,Lanjutkan
+main_menu,Main Menu,Menu Utama
+ready_anytime,Ready Anytime,Siap Kapanpun

@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cmxo6m4gf3e7b"]
+
+[ext_resource type="Theme" uid="uid://dryy6atotjwva" path="res://assets/themes/basic_theme.tres" id="1_5lajs"]
+[ext_resource type="Script" uid="uid://demdpao8h2lt8" path="res://scripts/visual_majager.gd" id="2_pdads"]
+
+[node name="VisualManager" type="Control" unique_id=869800991]
+z_index = 10
+layout_mode = 3
+anchors_preset = 0
+mouse_filter = 2
+theme = ExtResource("1_5lajs")
+script = ExtResource("2_pdads")

@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cfbgousu1nhxk"]
+
+[ext_resource type="Shader" uid="uid://t14rwdspfjox" path="res://assets/shaders/slash_piece.gdshader" id="1_70u1a"]
+[ext_resource type="Script" uid="uid://bq454fyw18dbp" path="res://scripts/slash_piece.gd" id="2_70u1a"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_8ypr8"]
+resource_local_to_scene = true
+shader = ExtResource("1_70u1a")
+shader_parameter/cut_start = Vector2(0, 0.5)
+shader_parameter/cut_end = Vector2(1, 0.5)
+shader_parameter/keep_positive_side = true
+shader_parameter/feather = 0.0
+
+[node name="SlashPiece" type="Sprite2D" unique_id=428249242]
+material = SubResource("ShaderMaterial_8ypr8")
+script = ExtResource("2_70u1a")

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://c17x62qawjd14"
+path="res://.godot/imported/crashing through debris 11.wav-ab1a70033097020c5680f295e84d0611.sample"
+
+[deps]
+
+source_file="res://assets/sfx/crashing through debris 11.wav"
+dest_files=["res://.godot/imported/crashing through debris 11.wav-ab1a70033097020c5680f295e84d0611.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

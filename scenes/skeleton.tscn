@@ -1,0 +1,134 @@
+[gd_scene format=3 uid="uid://c7bjyw21vcl5h"]
+
+[ext_resource type="Script" uid="uid://cak0ksdu3614a" path="res://scripts/enemy.gd" id="1_bnirc"]
+[ext_resource type="AudioStream" uid="uid://c12hyaftg152y" path="res://assets/sfx/crashing through debris 1.wav" id="2_bnirc"]
+[ext_resource type="Texture2D" uid="uid://c4s1lvc8slyyc" path="res://assets/sprites/skeleton/Skeleton Walk.png" id="3_5pgwy"]
+[ext_resource type="PackedScene" uid="uid://dcmpoa4es3vke" path="res://scenes/cutable.tscn" id="3_ivqcw"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_co0w8"]
+size = Vector2(11, 25)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_as5yx"]
+atlas = ExtResource("3_5pgwy")
+region = Rect2(0, 0, 22, 33)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p3rki"]
+atlas = ExtResource("3_5pgwy")
+region = Rect2(22, 0, 22, 33)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hempp"]
+atlas = ExtResource("3_5pgwy")
+region = Rect2(44, 0, 22, 33)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kkesd"]
+atlas = ExtResource("3_5pgwy")
+region = Rect2(66, 0, 22, 33)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_atymu"]
+atlas = ExtResource("3_5pgwy")
+region = Rect2(88, 0, 22, 33)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mw5yy"]
+atlas = ExtResource("3_5pgwy")
+region = Rect2(110, 0, 22, 33)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_68dtx"]
+atlas = ExtResource("3_5pgwy")
+region = Rect2(132, 0, 22, 33)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iqn5n"]
+atlas = ExtResource("3_5pgwy")
+region = Rect2(154, 0, 22, 33)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_covgy"]
+atlas = ExtResource("3_5pgwy")
+region = Rect2(176, 0, 22, 33)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sutrs"]
+atlas = ExtResource("3_5pgwy")
+region = Rect2(198, 0, 22, 33)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7774h"]
+atlas = ExtResource("3_5pgwy")
+region = Rect2(220, 0, 22, 33)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kk7il"]
+atlas = ExtResource("3_5pgwy")
+region = Rect2(242, 0, 22, 33)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_retfw"]
+atlas = ExtResource("3_5pgwy")
+region = Rect2(264, 0, 22, 33)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_k7wro"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_as5yx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p3rki")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hempp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kkesd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_atymu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mw5yy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_68dtx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iqn5n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_covgy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sutrs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7774h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kk7il")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_retfw")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 5.0
+}]
+
+[node name="skeleton" type="Area2D" unique_id=577946498 node_paths=PackedStringArray("sprite", "cutable")]
+visibility_layer = 513
+scale = Vector2(5, 5)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("1_bnirc")
+hit_sfx = ExtResource("2_bnirc")
+sprite = NodePath("SkeletonSprite")
+cutable = NodePath("Cutable")
+hp = 200
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1428412337]
+position = Vector2(3.4, 4.3999996)
+shape = SubResource("RectangleShape2D_co0w8")
+
+[node name="SkeletonSprite" type="AnimatedSprite2D" parent="." unique_id=1620696900]
+visibility_layer = 513
+sprite_frames = SubResource("SpriteFrames_k7wro")
+animation = &"walk"
+autoplay = "walk"
+frame_progress = 0.98260653
+flip_h = true
+
+[node name="Cutable" parent="." unique_id=273069337 instance=ExtResource("3_ivqcw")]

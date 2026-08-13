@@ -1,0 +1,1433 @@
+[gd_scene format=3 uid="uid://i3ukxn5bulq0"]
+
+[ext_resource type="Script" uid="uid://btxbv8pp6npw6" path="res://scripts/battle_ground.gd" id="1_v5en7"]
+[ext_resource type="PackedScene" uid="uid://cfvt35lve6p5m" path="res://scenes/slash_trail.tscn" id="2_3m5am"]
+[ext_resource type="AudioStream" uid="uid://dhckyvfxnyrp8" path="res://assets/sfx/knife 7.wav" id="3_68dtx"]
+[ext_resource type="AudioStream" uid="uid://ctt32cuygq6to" path="res://assets/sfx/dagger sheath 10.wav" id="3_ktkko"]
+[ext_resource type="Script" uid="uid://dvcd8vqds7wes" path="res://scripts/background.gd" id="4_4xqno"]
+[ext_resource type="Texture2D" uid="uid://c7m760re6fohb" path="res://assets/backgrounds/nature_4/1.png" id="5_4wbbo"]
+[ext_resource type="Shader" uid="uid://b64j6wbbll8iv" path="res://assets/shaders/silhouette .gdshader" id="6_g6dec"]
+[ext_resource type="Texture2D" uid="uid://deyknl7hqyl87" path="res://assets/backgrounds/nature_4/4.png" id="6_p7i3u"]
+[ext_resource type="Texture2D" uid="uid://djeegkuihh177" path="res://assets/backgrounds/nature_4/2.png" id="6_ppnkw"]
+[ext_resource type="Texture2D" uid="uid://cpug33e3x2eht" path="res://assets/backgrounds/nature_4/3.png" id="7_p7i3u"]
+[ext_resource type="Texture2D" uid="uid://nhneahksw1ui" path="res://assets/sprites/samurai/RUN.png" id="7_ppnkw"]
+[ext_resource type="Texture2D" uid="uid://du40m4uiaptml" path="res://assets/sprites/samurai/ATTACK 1.png" id="7_spgun"]
+[ext_resource type="Script" uid="uid://bhotr5gaca4x5" path="res://scripts/player.gd" id="10_6m33v"]
+[ext_resource type="Texture2D" uid="uid://m7wbimugcc1s" path="res://assets/sprites/samurai/IDLE.png" id="10_fldt5"]
+[ext_resource type="PackedScene" uid="uid://c7bjyw21vcl5h" path="res://scenes/skeleton.tscn" id="10_ktkko"]
+[ext_resource type="Script" uid="uid://o3kq4h7cu815" path="res://scripts/spawners.gd" id="11_co0w8"]
+[ext_resource type="PackedScene" uid="uid://c13iyixo8hi7y" path="res://scenes/bgm.tscn" id="12_g6dec"]
+[ext_resource type="PackedScene" uid="uid://bsixp7bivsx6y" path="res://scenes/coin.tscn" id="15_co0w8"]
+[ext_resource type="Texture2D" uid="uid://dr1ijhfo8tuxg" path="res://assets/sprites/#1 - Transparent Icons.png" id="15_eqyca"]
+[ext_resource type="PackedScene" uid="uid://cqfi72o5uf5sv" path="res://scenes/ui.tscn" id="16_d061s"]
+[ext_resource type="PackedScene" uid="uid://dbk6anb7dys15" path="res://scenes/bird.tscn" id="16_eqyca"]
+[ext_resource type="Script" uid="uid://g0g7ubi0e1c6" path="res://scripts/ui_manager.gd" id="17_1mooi"]
+[ext_resource type="Theme" uid="uid://dryy6atotjwva" path="res://assets/themes/basic_theme.tres" id="19_fldt5"]
+[ext_resource type="PackedScene" uid="uid://bcyfc2juoxesf" path="res://scenes/cat.tscn" id="19_iqn5n"]
+[ext_resource type="FontFile" uid="uid://by00f7qo4i6l" path="res://assets/fonts/samurai.ttf" id="19_o20tj"]
+[ext_resource type="PackedScene" uid="uid://bwkphuh0m8osi" path="res://scenes/npc.tscn" id="20_hempp"]
+[ext_resource type="Script" uid="uid://cypqf53ud1mx" path="res://scripts/joystick.gd" id="21_as5yx"]
+[ext_resource type="Shader" uid="uid://cmfc2uki4bit7" path="res://assets/shaders/flash_rect.gdshader" id="21_o20tj"]
+[ext_resource type="Shader" uid="uid://baxaj7fpt4ys0" path="res://assets/shaders/joystick_base.gdshader" id="21_yajgm"]
+[ext_resource type="Shader" uid="uid://b5cbw5dttqmj6" path="res://assets/shaders/joystick_knob.gdshader" id="22_as5yx"]
+[ext_resource type="Script" uid="uid://c0p1yrg3768ix" path="res://scripts/vfx.gd" id="23_bgs77"]
+[ext_resource type="Script" uid="uid://d18yg5b5f07p4" path="res://scripts/massage_panel.gd" id="24_blxvq"]
+[ext_resource type="Texture2D" uid="uid://bda0xshqjhmic" path="res://assets/ui/freefantasy.png" id="24_kewqj"]
+[ext_resource type="Script" uid="uid://dmi3pqiqm8j4i" path="res://scripts/api.gd" id="24_qn71o"]
+[ext_resource type="Script" uid="uid://bc6l58iduhfdq" path="res://scripts/main_menu.gd" id="27_7774h"]
+[ext_resource type="Script" uid="uid://cdqqyar55k28k" path="res://scripts/camera_manager.gd" id="28_p1qyu"]
+[ext_resource type="Script" uid="uid://bfp7kfax2lfn2" path="res://scripts/roam_gui.gd" id="30_mw5yy"]
+[ext_resource type="Script" uid="uid://br2ml5x5625y3" path="res://scripts/roam_npc_manager.gd" id="32_p3rki"]
+[ext_resource type="Script" uid="uid://c0lanh7i122a4" path="res://scripts/loading_screen.gd" id="33_kkesd"]
+[ext_resource type="Script" uid="uid://b58bkd4ob5y1x" path="res://scripts/dialogue_interaction.gd" id="34_atymu"]
+[ext_resource type="Script" uid="uid://bp04doxpaxeqi" path="res://scripts/search_panel.gd" id="36_covgy"]
+[ext_resource type="Script" uid="uid://b1x2aovbl60ay" path="res://scripts/confirmation_button.gd" id="39_sutrs"]
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_ktkko"]
+viewport_path = NodePath("CharacterViewport")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_co0w8"]
+resource_local_to_scene = true
+shader = ExtResource("6_g6dec")
+shader_parameter/character_texture = SubResource("ViewportTexture_ktkko")
+shader_parameter/silhouette_color = Color(0.08, 0.08, 0.12, 0.85)
+shader_parameter/outline_color = Color(1, 1, 1, 1)
+shader_parameter/outline_thickness = 2.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_p1qyu"]
+size = Vector2(20, 3)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kewqj"]
+atlas = ExtResource("7_spgun")
+region = Rect2(0, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_blxvq"]
+atlas = ExtResource("7_spgun")
+region = Rect2(96, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bgs77"]
+atlas = ExtResource("7_spgun")
+region = Rect2(192, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p1qyu"]
+atlas = ExtResource("7_spgun")
+region = Rect2(288, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6m33v"]
+atlas = ExtResource("7_spgun")
+region = Rect2(384, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kntpg"]
+atlas = ExtResource("7_spgun")
+region = Rect2(480, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yajgm"]
+atlas = ExtResource("7_spgun")
+region = Rect2(576, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p3rki"]
+atlas = ExtResource("10_fldt5")
+region = Rect2(0, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hempp"]
+atlas = ExtResource("10_fldt5")
+region = Rect2(96, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kkesd"]
+atlas = ExtResource("10_fldt5")
+region = Rect2(192, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_atymu"]
+atlas = ExtResource("10_fldt5")
+region = Rect2(288, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mw5yy"]
+atlas = ExtResource("10_fldt5")
+region = Rect2(384, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_68dtx"]
+atlas = ExtResource("10_fldt5")
+region = Rect2(480, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iqn5n"]
+atlas = ExtResource("10_fldt5")
+region = Rect2(576, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_covgy"]
+atlas = ExtResource("10_fldt5")
+region = Rect2(672, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sutrs"]
+atlas = ExtResource("10_fldt5")
+region = Rect2(768, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7774h"]
+atlas = ExtResource("10_fldt5")
+region = Rect2(864, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p7i3u"]
+atlas = ExtResource("7_ppnkw")
+region = Rect2(0, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_spgun"]
+atlas = ExtResource("7_ppnkw")
+region = Rect2(96, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4nq51"]
+atlas = ExtResource("7_ppnkw")
+region = Rect2(192, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fa2k3"]
+atlas = ExtResource("7_ppnkw")
+region = Rect2(288, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g6dec"]
+atlas = ExtResource("7_ppnkw")
+region = Rect2(384, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ktkko"]
+atlas = ExtResource("7_ppnkw")
+region = Rect2(480, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_co0w8"]
+atlas = ExtResource("7_ppnkw")
+region = Rect2(576, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d061s"]
+atlas = ExtResource("7_ppnkw")
+region = Rect2(672, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eqyca"]
+atlas = ExtResource("7_ppnkw")
+region = Rect2(768, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x0m1i"]
+atlas = ExtResource("7_ppnkw")
+region = Rect2(864, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ri30p"]
+atlas = ExtResource("7_ppnkw")
+region = Rect2(960, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1mooi"]
+atlas = ExtResource("7_ppnkw")
+region = Rect2(1056, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o20tj"]
+atlas = ExtResource("7_ppnkw")
+region = Rect2(1152, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fldt5"]
+atlas = ExtResource("7_ppnkw")
+region = Rect2(1248, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4xqno"]
+atlas = ExtResource("7_ppnkw")
+region = Rect2(1344, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qn71o"]
+atlas = ExtResource("7_ppnkw")
+region = Rect2(1440, 0, 96, 96)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_kewqj"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kewqj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_blxvq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bgs77")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p1qyu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6m33v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kntpg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yajgm")
+}],
+"loop": false,
+"name": &"attack",
+"speed": 24.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p3rki")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hempp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kkesd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_atymu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mw5yy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_68dtx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iqn5n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_covgy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sutrs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7774h")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p7i3u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_spgun")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4nq51")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fa2k3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g6dec")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ktkko")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_co0w8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d061s")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eqyca")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x0m1i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ri30p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1mooi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o20tj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fldt5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4xqno")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qn71o")
+}],
+"loop": true,
+"name": &"run",
+"speed": 12.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_as5yx"]
+atlas = ExtResource("15_eqyca")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_p1qyu"]
+normal = Vector2(0, 1)
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_as5yx"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_as5yx"]
+size = Vector2(30, 208)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_eqyca"]
+size = Vector2(20, 324)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kk7il"]
+atlas = ExtResource("15_eqyca")
+region = Rect2(160, 416, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_retfw"]
+atlas = ExtResource("15_eqyca")
+region = Rect2(128, 416, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h2aht"]
+atlas = ExtResource("15_eqyca")
+region = Rect2(192, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qvr27"]
+atlas = ExtResource("15_eqyca")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kk7il"]
+bg_color = Color(1, 1, 1, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_fldt5"]
+shader = ExtResource("21_o20tj")
+shader_parameter/intensity = 0.0
+shader_parameter/softness = 0.55
+shader_parameter/pulse_strength = 0.25
+shader_parameter/pulse_speed = 2.5
+shader_parameter/collapse = 0.0
+shader_parameter/death_glow = 0.0
+shader_parameter/death_color = Vector3(0.45, 0, 0)
+shader_parameter/desaturate = 0.0
+shader_parameter/darkness = 0.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k7wro"]
+atlas = ExtResource("24_kewqj")
+region = Rect2(168, 74, 66, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_roqwg"]
+atlas = ExtResource("24_kewqj")
+region = Rect2(64, 176, 16, 16)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_hempp"]
+shader = ExtResource("22_as5yx")
+shader_parameter/knob_color = Color(0.25, 0.25, 0.35, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_p3rki"]
+shader = ExtResource("21_yajgm")
+shader_parameter/border_color = Color(1, 1, 1, 0.4)
+shader_parameter/border_width = 0.04
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_63p5a"]
+atlas = ExtResource("15_eqyca")
+region = Rect2(288, 160, 32, 32)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_iqn5n"]
+shader = ExtResource("21_yajgm")
+shader_parameter/border_color = Color(1, 1, 1, 0.4)
+shader_parameter/border_width = 0.04
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1rbhj"]
+atlas = ExtResource("15_eqyca")
+region = Rect2(256, 320, 32, 32)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7774h"]
+bg_color = Color(0.5647059, 0.33333334, 0.2509804, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[node name="BattleGround" type="Node2D" unique_id=2123847821]
+visibility_layer = 513
+texture_filter = 1
+script = ExtResource("1_v5en7")
+slash_trail_scene = ExtResource("2_3m5am")
+slash_sfx = ExtResource("3_68dtx")
+sheathed_sfx = ExtResource("3_ktkko")
+
+[node name="Background" type="Node2D" parent="." unique_id=1430351340]
+script = ExtResource("4_4xqno")
+
+[node name="Sky" type="Parallax2D" parent="Background" unique_id=1584197854]
+repeat_size = Vector2(576, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="Background/Sky" unique_id=1711508737]
+texture = ExtResource("5_4wbbo")
+centered = false
+
+[node name="Cloud" type="Parallax2D" parent="Background" unique_id=1271936841]
+scroll_scale = Vector2(0.1, 0.1)
+repeat_size = Vector2(576, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="Background/Cloud" unique_id=878223712]
+texture = ExtResource("6_ppnkw")
+centered = false
+
+[node name="Background" type="Parallax2D" parent="Background" unique_id=46114443]
+scroll_scale = Vector2(0.8, 0.8)
+repeat_size = Vector2(576, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="Background/Background" unique_id=549534250]
+texture = ExtResource("7_p7i3u")
+centered = false
+
+[node name="Foreground" type="Parallax2D" parent="Background" unique_id=456954715]
+z_index = 1
+scroll_offset = Vector2(0, 32)
+repeat_size = Vector2(576, 0)
+
+[node name="Foreground" type="Sprite2D" parent="Background/Foreground" unique_id=168075208]
+unique_name_in_owner = true
+material = SubResource("ShaderMaterial_co0w8")
+texture = ExtResource("6_p7i3u")
+centered = false
+
+[node name="Player" type="CharacterBody2D" parent="." unique_id=993152309]
+unique_name_in_owner = true
+visibility_layer = 513
+position = Vector2(80, 240)
+collision_layer = 2
+motion_mode = 1
+script = ExtResource("10_6m33v")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=1717850389]
+position = Vector2(0, 31.5)
+shape = SubResource("RectangleShape2D_p1qyu")
+
+[node name="PlayerSprite" type="AnimatedSprite2D" parent="Player" unique_id=402442750]
+unique_name_in_owner = true
+visibility_layer = 513
+sprite_frames = SubResource("SpriteFrames_kewqj")
+animation = &"idle"
+frame_progress = 0.30186248
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1600198062]
+unique_name_in_owner = true
+position = Vector2(288, 162)
+limit_bottom = 356
+position_smoothing_enabled = true
+
+[node name="Spawners" type="Node2D" parent="." unique_id=2137826551]
+visibility_layer = 513
+script = ExtResource("11_co0w8")
+skeleton_scene = ExtResource("10_ktkko")
+bird_scene = ExtResource("16_eqyca")
+coin_scene = ExtResource("15_co0w8")
+cat_scene = ExtResource("19_iqn5n")
+bird_warning = SubResource("AtlasTexture_as5yx")
+
+[node name="Spawner_1" type="Node2D" parent="Spawners" unique_id=332157897]
+visibility_layer = 513
+position = Vector2(720, 280)
+metadata/index = 1
+
+[node name="Spawner_2" type="Node2D" parent="Spawners" unique_id=1493336332]
+visibility_layer = 513
+position = Vector2(720, 124)
+metadata/index = 1
+
+[node name="Boundaries" type="Node2D" parent="." unique_id=1896542836]
+
+[node name="Top" type="StaticBody2D" parent="Boundaries" unique_id=2141067377]
+position = Vector2(0, 264)
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Boundaries/Top" unique_id=1577195499]
+shape = SubResource("WorldBoundaryShape2D_p1qyu")
+
+[node name="Bottom" type="StaticBody2D" parent="Boundaries" unique_id=1298241622]
+position = Vector2(0, 356)
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Boundaries/Bottom" unique_id=1967689838]
+shape = SubResource("WorldBoundaryShape2D_as5yx")
+
+[node name="RightWall" type="StaticBody2D" parent="Boundaries" unique_id=2078541145]
+position = Vector2(6220, 388)
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Boundaries/RightWall" unique_id=1909961202]
+position = Vector2(5, -94)
+shape = SubResource("RectangleShape2D_as5yx")
+
+[node name="Border" type="Area2D" parent="Boundaries" unique_id=727130914]
+position = Vector2(-32, 162)
+collision_mask = 12
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Boundaries/Border" unique_id=2122647184]
+shape = SubResource("RectangleShape2D_eqyca")
+
+[node name="RoamNPCManager" type="Node2D" parent="." unique_id=628438167 node_paths=PackedStringArray("dialogue_interaction")]
+process_mode = 3
+visibility_layer = 513
+script = ExtResource("32_p3rki")
+npc_scene = ExtResource("20_hempp")
+dialogue_interaction = NodePath("../UIManager/DialogueInteraction")
+
+[node name="AdminGantengGabut" parent="RoamNPCManager" unique_id=70211372 instance=ExtResource("20_hempp")]
+position = Vector2(5967, 269)
+initial_player_name = "Admin Ganteng"
+initial_bark = "What the heck are you doing here?"
+initial_dialogue = "He said there’s nothing here…
+Then added a wall.
+
+Oh, yea... He also asked you to subscribe to his YouTube channel. 
+It's Mungkidi Entertainment in case you don't know."
+is_sprite_fliped = true
+can_roam = false
+
+[node name="MungkidiGabut" parent="RoamNPCManager" unique_id=179711322 instance=ExtResource("20_hempp")]
+position = Vector2(6128, 299)
+initial_player_name = "Mungkidi"
+initial_bark = "Disini ngga ada apa-apa!"
+initial_dialogue = "Lah… nyapain ke sini… ngga ada apa-apa di sini. 
+
+Serius. Cuma kosong doang kok… 
+Yaudah deh, nih aku kasih tembok transparan.
+
+Biar kamu ngga buang waktu terus ke kanan.
+
+Oh iya... Subscribe Channel aku, ya. Hehe."
+initial_is_cat = true
+can_roam = false
+
+[node name="CameraController" type="Node2D" parent="." unique_id=1079454625]
+unique_name_in_owner = true
+script = ExtResource("28_p1qyu")
+
+[node name="UIManager" type="CanvasLayer" parent="." unique_id=462060754]
+unique_name_in_owner = true
+script = ExtResource("17_1mooi")
+
+[node name="BattleGUI" parent="UIManager" unique_id=2032085523 instance=ExtResource("16_d061s")]
+unique_name_in_owner = true
+visible = false
+mouse_filter = 2
+
+[node name="MainMenu" type="Control" parent="UIManager" unique_id=2107744595]
+unique_name_in_owner = true
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("19_fldt5")
+script = ExtResource("27_7774h")
+
+[node name="Title" type="VBoxContainer" parent="UIManager/MainMenu" unique_id=1401363480]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -70.0
+offset_top = 64.0
+offset_right = 70.0
+offset_bottom = 131.0
+grow_horizontal = 2
+
+[node name="TitleLabel" type="Label" parent="UIManager/MainMenu/Title" unique_id=2063929308]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("19_o20tj")
+theme_override_font_sizes/font_size = 32
+text = "title"
+horizontal_alignment = 1
+
+[node name="Subtitle" type="Label" parent="UIManager/MainMenu/Title" unique_id=825305147]
+layout_mode = 2
+text = "subtitle"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UIManager/MainMenu" unique_id=2028000037]
+custom_minimum_size = Vector2(256, 128)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -128.0
+offset_top = -160.0
+offset_right = 128.0
+offset_bottom = -32.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="StartButton" type="Button" parent="UIManager/MainMenu/VBoxContainer" unique_id=10782486]
+layout_mode = 2
+size_flags_vertical = 3
+text = "play"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="UIManager/MainMenu/VBoxContainer" unique_id=920184370]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="RoamButton" type="Button" parent="UIManager/MainMenu/VBoxContainer/HBoxContainer" unique_id=1233276725]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+disabled = true
+text = "roaming"
+
+[node name="MessageSettingButton" type="TextureButton" parent="UIManager/MainMenu/VBoxContainer/HBoxContainer" unique_id=593646179]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.3
+theme = ExtResource("19_fldt5")
+texture_normal = SubResource("AtlasTexture_kk7il")
+texture_pressed = SubResource("AtlasTexture_retfw")
+stretch_mode = 3
+
+[node name="ResetButton" type="TextureButton" parent="UIManager/MainMenu/VBoxContainer/HBoxContainer" unique_id=1364915196]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.3
+theme = ExtResource("19_fldt5")
+texture_normal = SubResource("AtlasTexture_h2aht")
+stretch_mode = 3
+
+[node name="ExitButton" type="Button" parent="UIManager/MainMenu/VBoxContainer" unique_id=494877305]
+layout_mode = 2
+size_flags_vertical = 3
+text = "quit"
+
+[node name="HBoxContainer" type="VBoxContainer" parent="UIManager/MainMenu" unique_id=2112342992]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -144.0
+offset_top = -100.0
+offset_right = -16.0
+offset_bottom = -32.0
+grow_horizontal = 0
+grow_vertical = 0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="UIManager/MainMenu/HBoxContainer" unique_id=137756865]
+layout_mode = 2
+alignment = 1
+
+[node name="LanguageSetting" type="TextureButton" parent="UIManager/MainMenu/HBoxContainer/HBoxContainer" unique_id=470119541]
+unique_name_in_owner = true
+layout_mode = 2
+texture_normal = SubResource("AtlasTexture_qvr27")
+
+[node name="CreditButton" type="Button" parent="UIManager/MainMenu/HBoxContainer" unique_id=1041239783]
+custom_minimum_size = Vector2(0, 32)
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "Credits"
+
+[node name="HighScoreLabel" type="Label" parent="UIManager/MainMenu" unique_id=540265698]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 32.0
+offset_right = 240.0
+offset_bottom = 48.0
+text = "High Score: 0"
+
+[node name="CreditPanel" type="PanelContainer" parent="UIManager/MainMenu" unique_id=1966769073]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="UIManager/MainMenu/CreditPanel" unique_id=1881366603]
+layout_mode = 2
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 32
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 32
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UIManager/MainMenu/CreditPanel/MarginContainer" unique_id=2068843119]
+layout_mode = 2
+
+[node name="RichTextLabel" type="RichTextLabel" parent="UIManager/MainMenu/CreditPanel/MarginContainer/VBoxContainer" unique_id=2037624910]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/normal_font_size = 12
+text = "Special thanks to all the talented creators whose assets made this game possible.
+
+- Cat sprite by LuizMelo
+
+- Samurai sprite by Mattz Art
+
+- Skeleton sprite by Jesse Munguia
+
+- Bird sprite by ma9ici4n
+
+- Background by CraftPix
+
+- SFX by FilmCow
+
+- BGM by doranarasi
+
+- UI by shikashipx and ToffeeCraft
+
+Of course Godot too! Thanks Godot.
+
+Also, my subscriber on YouTube Mungkidi Entertainment 
+
+And The Players too, Thanks a lot guys!"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="UIManager/MainMenu/CreditPanel/MarginContainer/VBoxContainer" unique_id=1236370479]
+layout_mode = 2
+alignment = 2
+
+[node name="ReturnButton" type="Button" parent="UIManager/MainMenu/CreditPanel/MarginContainer/VBoxContainer/HBoxContainer" unique_id=897543155]
+custom_minimum_size = Vector2(128, 32)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_kk7il")
+text = "return"
+
+[node name="VFX" type="Control" parent="UIManager" unique_id=1492494153 node_paths=PackedStringArray("root")]
+unique_name_in_owner = true
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme = ExtResource("19_fldt5")
+script = ExtResource("23_bgs77")
+root = NodePath("../..")
+
+[node name="FlashRect" type="ColorRect" parent="UIManager/VFX" unique_id=719270696]
+unique_name_in_owner = true
+material = SubResource("ShaderMaterial_fldt5")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="WhiteFlash" type="ColorRect" parent="UIManager/VFX" unique_id=53680209]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(1, 1, 1, 0)
+
+[node name="RedFlash" type="ColorRect" parent="UIManager/VFX" unique_id=72152919]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(1, 1, 1, 0)
+
+[node name="GameOverLabel" type="Label" parent="UIManager/VFX" unique_id=192380743]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -216.0
+offset_top = -24.0
+offset_right = 216.0
+offset_bottom = 24.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 48
+text = "Game Over"
+horizontal_alignment = 1
+
+[node name="MessagePanel" type="Control" parent="UIManager" unique_id=1234289854 node_paths=PackedStringArray("root", "name_form", "bark_form", "dialogue_form", "is_cat_toggle", "cancel_button", "create_button", "unlock_button")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("19_fldt5")
+script = ExtResource("24_blxvq")
+root = NodePath("../..")
+name_form = NodePath("VBoxContainer/HBoxContainer2/NameForm/LineEdit")
+bark_form = NodePath("VBoxContainer/BarkForm/LineEdit")
+dialogue_form = NodePath("VBoxContainer/DialoqueForm/TextEdit")
+is_cat_toggle = NodePath("VBoxContainer/HBoxContainer/CatConfirmation/CheckButton")
+cancel_button = NodePath("VBoxContainer/HBoxContainer/Buttons/CancelButton")
+create_button = NodePath("VBoxContainer/HBoxContainer/Buttons/CreateButton")
+unlock_button = NodePath("VBoxContainer/HBoxContainer2/PositionLock/UnlockButton")
+
+[node name="TextureRect" type="TextureRect" parent="UIManager/MessagePanel" unique_id=715475519]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("AtlasTexture_k7wro")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UIManager/MessagePanel" unique_id=1254441215]
+custom_minimum_size = Vector2(448, 248)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -224.0
+offset_top = -124.0
+offset_right = 224.0
+offset_bottom = 124.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="UIManager/MessagePanel/VBoxContainer" unique_id=1413761088]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="NameForm" type="VBoxContainer" parent="UIManager/MessagePanel/VBoxContainer/HBoxContainer2" unique_id=1107152166]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Label" type="Label" parent="UIManager/MessagePanel/VBoxContainer/HBoxContainer2/NameForm" unique_id=51537959]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "name"
+
+[node name="LineEdit" type="LineEdit" parent="UIManager/MessagePanel/VBoxContainer/HBoxContainer2/NameForm" unique_id=818725267]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 12
+placeholder_text = "max_char_20"
+max_length = 20
+
+[node name="PositionLock" type="Control" parent="UIManager/MessagePanel/VBoxContainer/HBoxContainer2" unique_id=309717138]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.6
+
+[node name="PositionForm" type="VBoxContainer" parent="UIManager/MessagePanel/VBoxContainer/HBoxContainer2/PositionLock" unique_id=1315179790]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+
+[node name="Label" type="Label" parent="UIManager/MessagePanel/VBoxContainer/HBoxContainer2/PositionLock/PositionForm" unique_id=1337323969]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "position"
+
+[node name="LineEdit" type="LineEdit" parent="UIManager/MessagePanel/VBoxContainer/HBoxContainer2/PositionLock/PositionForm" unique_id=982379891]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="UnlockButton" type="Button" parent="UIManager/MessagePanel/VBoxContainer/HBoxContainer2/PositionLock" unique_id=1455480156]
+custom_minimum_size = Vector2(168, 56)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -84.0
+offset_top = -28.0
+offset_right = 84.0
+offset_bottom = 28.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 12
+text = "unlock"
+icon = SubResource("AtlasTexture_roqwg")
+expand_icon = true
+
+[node name="BarkForm" type="VBoxContainer" parent="UIManager/MessagePanel/VBoxContainer" unique_id=236068288]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Label" type="Label" parent="UIManager/MessagePanel/VBoxContainer/BarkForm" unique_id=579672441]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "bark"
+
+[node name="LineEdit" type="LineEdit" parent="UIManager/MessagePanel/VBoxContainer/BarkForm" unique_id=2102117729]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 12
+placeholder_text = "max_char_60"
+max_length = 60
+
+[node name="DialoqueForm" type="VBoxContainer" parent="UIManager/MessagePanel/VBoxContainer" unique_id=1512395133]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 1.5
+
+[node name="Label" type="Label" parent="UIManager/MessagePanel/VBoxContainer/DialoqueForm" unique_id=1599763752]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "dialogue"
+
+[node name="TextEdit" type="TextEdit" parent="UIManager/MessagePanel/VBoxContainer/DialoqueForm" unique_id=1092796334]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 12
+placeholder_text = "max_char_200"
+wrap_mode = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="UIManager/MessagePanel/VBoxContainer" unique_id=2107622523]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="CatConfirmation" type="HBoxContainer" parent="UIManager/MessagePanel/VBoxContainer/HBoxContainer" unique_id=1360707395]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CheckButton" type="CheckButton" parent="UIManager/MessagePanel/VBoxContainer/HBoxContainer/CatConfirmation" unique_id=416456919]
+custom_minimum_size = Vector2(160, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "is_cat"
+autowrap_mode = 3
+
+[node name="Buttons" type="HBoxContainer" parent="UIManager/MessagePanel/VBoxContainer/HBoxContainer" unique_id=360690014]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="CancelButton" type="Button" parent="UIManager/MessagePanel/VBoxContainer/HBoxContainer/Buttons" unique_id=1318891142]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 14
+text = "cancel"
+
+[node name="CreateButton" type="Button" parent="UIManager/MessagePanel/VBoxContainer/HBoxContainer/Buttons" unique_id=1535751138]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 14
+text = "create"
+
+[node name="ErrorWarning" type="Label" parent="UIManager/MessagePanel" unique_id=1694398689]
+visible = false
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_top = 16.0
+offset_right = 20.0
+offset_bottom = 32.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(1, 0.3019608, 0.30980393, 1)
+text = "Warning"
+horizontal_alignment = 1
+
+[node name="RoamGUI" type="Control" parent="UIManager" unique_id=1137220171 node_paths=PackedStringArray("player", "ui_manager", "destination_form")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme = ExtResource("19_fldt5")
+script = ExtResource("30_mw5yy")
+player = NodePath("../../Player")
+ui_manager = NodePath("..")
+destination_form = NodePath("SearchPanel/VBoxContainer/DestinationForm/LineEdit")
+
+[node name="Joystick" type="Control" parent="UIManager/RoamGUI" unique_id=811079398]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 64.0
+offset_top = -64.0
+offset_right = 64.0
+offset_bottom = -64.0
+grow_vertical = 0
+script = ExtResource("21_as5yx")
+
+[node name="Knob" type="ColorRect" parent="UIManager/RoamGUI/Joystick" unique_id=1919034329]
+material = SubResource("ShaderMaterial_hempp")
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Base" type="ColorRect" parent="UIManager/RoamGUI/Joystick" unique_id=268564701]
+material = SubResource("ShaderMaterial_p3rki")
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -40.0
+offset_top = -40.0
+offset_right = 40.0
+offset_bottom = 40.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DistanceLabel" type="Label" parent="UIManager/RoamGUI" unique_id=1871332152]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_top = 32.0
+offset_right = 20.0
+offset_bottom = 55.0
+grow_horizontal = 2
+text = "000"
+
+[node name="ReturnButton" type="Button" parent="UIManager/RoamGUI" unique_id=716909490]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -174.0
+offset_top = 32.0
+offset_right = -32.0
+offset_bottom = 72.0
+grow_horizontal = 0
+theme_override_font_sizes/font_size = 14
+text = "return"
+icon = SubResource("AtlasTexture_63p5a")
+
+[node name="SearchButton" type="Button" parent="UIManager/RoamGUI" unique_id=1600263979]
+modulate = Color(1, 1, 1, 0.34500003)
+material = SubResource("ShaderMaterial_iqn5n")
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -144.0
+offset_top = -144.0
+offset_right = -64.0
+offset_bottom = -64.0
+grow_horizontal = 0
+grow_vertical = 0
+
+[node name="TextureRect" type="TextureRect" parent="UIManager/RoamGUI/SearchButton" unique_id=1247536771]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("AtlasTexture_1rbhj")
+expand_mode = 1
+stretch_mode = 3
+
+[node name="SearchPanel" type="Control" parent="UIManager/RoamGUI" unique_id=142821701 node_paths=PackedStringArray("name_form", "destination_form", "find_button", "teleport_button", "return_button")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme = ExtResource("19_fldt5")
+script = ExtResource("36_covgy")
+name_form = NodePath("VBoxContainer/PlayerNameForm/HBoxContainer/LineEdit")
+destination_form = NodePath("VBoxContainer/DestinationForm/LineEdit")
+find_button = NodePath("VBoxContainer/PlayerNameForm/HBoxContainer/FindPlayerButton")
+teleport_button = NodePath("VBoxContainer/HBoxContainer/TeleportButton")
+return_button = NodePath("VBoxContainer/HBoxContainer/ReturnButton")
+
+[node name="TextureRect" type="TextureRect" parent="UIManager/RoamGUI/SearchPanel" unique_id=1706319085]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("AtlasTexture_k7wro")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UIManager/RoamGUI/SearchPanel" unique_id=1784201055]
+custom_minimum_size = Vector2(432, 232)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -216.0
+offset_top = -116.0
+offset_right = 216.0
+offset_bottom = 116.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 16
+
+[node name="PlayerNameForm" type="VBoxContainer" parent="UIManager/RoamGUI/SearchPanel/VBoxContainer" unique_id=1301708818]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Label" type="Label" parent="UIManager/RoamGUI/SearchPanel/VBoxContainer/PlayerNameForm" unique_id=362664692]
+layout_mode = 2
+text = "player_name"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="UIManager/RoamGUI/SearchPanel/VBoxContainer/PlayerNameForm" unique_id=1075057583]
+layout_mode = 2
+
+[node name="LineEdit" type="LineEdit" parent="UIManager/RoamGUI/SearchPanel/VBoxContainer/PlayerNameForm/HBoxContainer" unique_id=1454496114]
+custom_minimum_size = Vector2(0, 32)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="FindPlayerButton" type="Button" parent="UIManager/RoamGUI/SearchPanel/VBoxContainer/PlayerNameForm/HBoxContainer" unique_id=310710308]
+custom_minimum_size = Vector2(120, 0)
+layout_mode = 2
+text = "find"
+
+[node name="DestinationForm" type="VBoxContainer" parent="UIManager/RoamGUI/SearchPanel/VBoxContainer" unique_id=1842539781]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="Label" type="Label" parent="UIManager/RoamGUI/SearchPanel/VBoxContainer/DestinationForm" unique_id=332078800]
+layout_mode = 2
+text = "destination"
+
+[node name="LineEdit" type="LineEdit" parent="UIManager/RoamGUI/SearchPanel/VBoxContainer/DestinationForm" unique_id=533028545]
+custom_minimum_size = Vector2(0, 32)
+layout_mode = 2
+
+[node name="Control" type="Control" parent="UIManager/RoamGUI/SearchPanel/VBoxContainer" unique_id=1974877752]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="UIManager/RoamGUI/SearchPanel/VBoxContainer" unique_id=1691935506]
+layout_mode = 2
+alignment = 2
+
+[node name="ReturnButton" type="Button" parent="UIManager/RoamGUI/SearchPanel/VBoxContainer/HBoxContainer" unique_id=459577035]
+custom_minimum_size = Vector2(120, 32)
+layout_mode = 2
+text = "return"
+
+[node name="TeleportButton" type="Button" parent="UIManager/RoamGUI/SearchPanel/VBoxContainer/HBoxContainer" unique_id=1789545108]
+custom_minimum_size = Vector2(120, 32)
+layout_mode = 2
+text = "go"
+
+[node name="ErrorWarning" type="Label" parent="UIManager/RoamGUI/SearchPanel" unique_id=1910129494]
+visible = false
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_top = 16.0
+offset_right = 20.0
+offset_bottom = 32.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(1, 0.3019608, 0.30980393, 1)
+text = "Warning"
+horizontal_alignment = 1
+
+[node name="LoadingScreen" type="ColorRect" parent="UIManager" unique_id=1086967894]
+unique_name_in_owner = true
+process_mode = 3
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("19_fldt5")
+color = Color(0, 0, 0, 0.38000003)
+script = ExtResource("33_kkesd")
+
+[node name="Label" type="Label" parent="UIManager/LoadingScreen" unique_id=656879973]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "Memuat..."
+
+[node name="DialogueInteraction" type="Control" parent="UIManager" unique_id=440321498 node_paths=PackedStringArray("name_label", "dialogue_text")]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -32.0
+offset_bottom = -32.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("19_fldt5")
+script = ExtResource("34_atymu")
+name_label = NodePath("DialogueBox/HBoxContainer/PanelContainer/MarginContainer/Label")
+dialogue_text = NodePath("DialogueBox/PanelContainer/MarginContainer/RichTextLabel")
+
+[node name="DialogueBox" type="VBoxContainer" parent="UIManager/DialogueInteraction" unique_id=489858908]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -170.0
+offset_top = -136.0
+offset_right = 170.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="UIManager/DialogueInteraction/DialogueBox" unique_id=1761827525]
+layout_mode = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="UIManager/DialogueInteraction/DialogueBox/HBoxContainer" unique_id=1680384978]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="UIManager/DialogueInteraction/DialogueBox/HBoxContainer/PanelContainer" unique_id=1923105361]
+layout_mode = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
+
+[node name="Label" type="Label" parent="UIManager/DialogueInteraction/DialogueBox/HBoxContainer/PanelContainer/MarginContainer" unique_id=239683594]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Player Name"
+
+[node name="PanelContainer" type="PanelContainer" parent="UIManager/DialogueInteraction/DialogueBox" unique_id=1860387615]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="UIManager/DialogueInteraction/DialogueBox/PanelContainer" unique_id=1754259140]
+layout_mode = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
+
+[node name="RichTextLabel" type="RichTextLabel" parent="UIManager/DialogueInteraction/DialogueBox/PanelContainer/MarginContainer" unique_id=802771001]
+custom_minimum_size = Vector2(324, 80)
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 12
+
+[node name="ConfirmationButton" type="PanelContainer" parent="UIManager" unique_id=1510049962 node_paths=PackedStringArray("message_label")]
+unique_name_in_owner = true
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("19_fldt5")
+theme_override_styles/panel = SubResource("StyleBoxFlat_7774h")
+script = ExtResource("39_sutrs")
+message_label = NodePath("MarginContainer/VBoxContainer/MessageLabel")
+
+[node name="MarginContainer" type="MarginContainer" parent="UIManager/ConfirmationButton" unique_id=655197073]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 8
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UIManager/ConfirmationButton/MarginContainer" unique_id=187451113]
+layout_mode = 2
+
+[node name="MessageLabel" type="Label" parent="UIManager/ConfirmationButton/MarginContainer/VBoxContainer" unique_id=423721115]
+layout_mode = 2
+horizontal_alignment = 1
+
+[node name="Label" type="Label" parent="UIManager/ConfirmationButton/MarginContainer/VBoxContainer" unique_id=59625559]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "are_you_sure"
+horizontal_alignment = 1
+
+[node name="Control" type="Control" parent="UIManager/ConfirmationButton/MarginContainer/VBoxContainer" unique_id=2021956288]
+custom_minimum_size = Vector2(0, 16)
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="UIManager/ConfirmationButton/MarginContainer/VBoxContainer" unique_id=458492473]
+layout_mode = 2
+
+[node name="CancelButton" type="Button" parent="UIManager/ConfirmationButton/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1937087512]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "no"
+
+[node name="ConfirmButton" type="Button" parent="UIManager/ConfirmationButton/MarginContainer/VBoxContainer/HBoxContainer" unique_id=242513149]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.8
+text = "yes"
+
+[node name="CharacterViewport" type="SubViewport" parent="." unique_id=518600193]
+unique_name_in_owner = true
+disable_3d = true
+transparent_bg = true
+handle_input_locally = false
+canvas_cull_mask = 4294966784
+oversampling = false
+size = Vector2i(576, 324)
+render_target_update_mode = 4
+
+[node name="SubCamera2D" type="Camera2D" parent="CharacterViewport" unique_id=1289692807]
+unique_name_in_owner = true
+position = Vector2(288, 162)
+limit_bottom = 356
+position_smoothing_enabled = true
+
+[node name="BGM" parent="." unique_id=1601067630 instance=ExtResource("12_g6dec")]
+process_mode = 3
+
+[node name="API" type="Node" parent="." unique_id=635065286]
+unique_name_in_owner = true
+process_mode = 3
+script = ExtResource("24_qn71o")
+
+[node name="HTTPRequest" type="HTTPRequest" parent="API" unique_id=64472104]
+
+[connection signal="area_entered" from="Boundaries/Border" to="." method="_on_border_area_entered"]
+[connection signal="gui_input" from="UIManager/MainMenu" to="UIManager" method="_on_main_menu_gui_input"]
+[connection signal="button_up" from="UIManager/MainMenu/VBoxContainer/StartButton" to="UIManager" method="_on_start_button_button_up"]
+[connection signal="button_up" from="UIManager/MainMenu/VBoxContainer/HBoxContainer/RoamButton" to="UIManager" method="_on_roam_button_button_up"]
+[connection signal="button_up" from="UIManager/MainMenu/VBoxContainer/HBoxContainer/MessageSettingButton" to="UIManager/MainMenu" method="_on_message_setting_button_button_up"]
+[connection signal="button_up" from="UIManager/MainMenu/VBoxContainer/HBoxContainer/ResetButton" to="UIManager/MainMenu" method="_on_reset_button_button_up"]
+[connection signal="button_up" from="UIManager/MainMenu/VBoxContainer/ExitButton" to="UIManager/MainMenu" method="_on_exit_button_button_up"]
+[connection signal="button_up" from="UIManager/MainMenu/HBoxContainer/HBoxContainer/LanguageSetting" to="UIManager/MainMenu" method="_on_language_setting_button_up"]
+[connection signal="button_up" from="UIManager/MainMenu/HBoxContainer/CreditButton" to="UIManager/MainMenu" method="_on_credit_button_button_up"]
+[connection signal="button_up" from="UIManager/MainMenu/CreditPanel/MarginContainer/VBoxContainer/HBoxContainer/ReturnButton" to="UIManager/MainMenu" method="_on_return_button_button_up"]
+[connection signal="focus_entered" from="UIManager/MessagePanel/VBoxContainer/HBoxContainer2/NameForm/LineEdit" to="UIManager/MessagePanel" method="_on_name_line_edit_focus_entered"]
+[connection signal="focus_exited" from="UIManager/MessagePanel/VBoxContainer/HBoxContainer2/NameForm/LineEdit" to="UIManager/MessagePanel" method="_on_focus_exited"]
+[connection signal="button_up" from="UIManager/MessagePanel/VBoxContainer/HBoxContainer2/PositionLock/UnlockButton" to="UIManager/MessagePanel" method="_on_unlock_button_button_up"]
+[connection signal="focus_entered" from="UIManager/MessagePanel/VBoxContainer/BarkForm/LineEdit" to="UIManager/MessagePanel" method="_on_bark_line_edit_focus_entered"]
+[connection signal="focus_exited" from="UIManager/MessagePanel/VBoxContainer/BarkForm/LineEdit" to="UIManager/MessagePanel" method="_on_focus_exited"]
+[connection signal="focus_entered" from="UIManager/MessagePanel/VBoxContainer/DialoqueForm/TextEdit" to="UIManager/MessagePanel" method="_on_dialogue_text_edit_focus_entered"]
+[connection signal="focus_exited" from="UIManager/MessagePanel/VBoxContainer/DialoqueForm/TextEdit" to="UIManager/MessagePanel" method="_on_focus_exited"]
+[connection signal="gui_input" from="UIManager/MessagePanel/VBoxContainer/DialoqueForm/TextEdit" to="UIManager/MessagePanel" method="_on_text_edit_gui_input"]
+[connection signal="text_changed" from="UIManager/MessagePanel/VBoxContainer/DialoqueForm/TextEdit" to="UIManager/MessagePanel" method="_on_text_edit_text_changed"]
+[connection signal="button_up" from="UIManager/MessagePanel/VBoxContainer/HBoxContainer/Buttons/CancelButton" to="UIManager/MessagePanel" method="_on_cancel_button_button_up"]
+[connection signal="button_up" from="UIManager/MessagePanel/VBoxContainer/HBoxContainer/Buttons/CreateButton" to="UIManager/MessagePanel" method="_on_create_button_button_up"]
+[connection signal="gui_input" from="UIManager/RoamGUI/Joystick/Base" to="UIManager/RoamGUI/Joystick" method="_on_base_gui_input"]
+[connection signal="button_up" from="UIManager/RoamGUI/ReturnButton" to="UIManager/RoamGUI" method="_on_return_button_button_up"]
+[connection signal="button_up" from="UIManager/RoamGUI/SearchButton" to="UIManager/RoamGUI" method="_on_search_button_button_up"]
+[connection signal="visibility_changed" from="UIManager/RoamGUI/SearchPanel" to="UIManager/RoamGUI/SearchPanel" method="_on_visibility_changed"]
+[connection signal="focus_entered" from="UIManager/RoamGUI/SearchPanel/VBoxContainer/PlayerNameForm/HBoxContainer/LineEdit" to="UIManager/RoamGUI/SearchPanel" method="_on_name_line_edit_focus_entered"]
+[connection signal="focus_exited" from="UIManager/RoamGUI/SearchPanel/VBoxContainer/PlayerNameForm/HBoxContainer/LineEdit" to="UIManager/RoamGUI/SearchPanel" method="_on_focus_exited"]
+[connection signal="button_up" from="UIManager/RoamGUI/SearchPanel/VBoxContainer/PlayerNameForm/HBoxContainer/FindPlayerButton" to="UIManager/RoamGUI/SearchPanel" method="_on_find_player_button_button_up"]
+[connection signal="focus_entered" from="UIManager/RoamGUI/SearchPanel/VBoxContainer/DestinationForm/LineEdit" to="UIManager/RoamGUI/SearchPanel" method="_on_destination_line_edit_focus_entered"]
+[connection signal="focus_exited" from="UIManager/RoamGUI/SearchPanel/VBoxContainer/DestinationForm/LineEdit" to="UIManager/RoamGUI/SearchPanel" method="_on_focus_exited"]
+[connection signal="button_up" from="UIManager/RoamGUI/SearchPanel/VBoxContainer/HBoxContainer/ReturnButton" to="UIManager/RoamGUI/SearchPanel" method="_on_return_button_button_up"]
+[connection signal="button_up" from="UIManager/RoamGUI/SearchPanel/VBoxContainer/HBoxContainer/TeleportButton" to="UIManager/RoamGUI/SearchPanel" method="_on_teleport_button_button_up"]
+[connection signal="button_up" from="UIManager/ConfirmationButton/MarginContainer/VBoxContainer/HBoxContainer/CancelButton" to="UIManager/ConfirmationButton" method="_on_cancel_button_button_up"]
+[connection signal="button_up" from="UIManager/ConfirmationButton/MarginContainer/VBoxContainer/HBoxContainer/ConfirmButton" to="UIManager/ConfirmationButton" method="_on_confirm_button_button_up"]

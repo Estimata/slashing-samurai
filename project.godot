@@ -1,0 +1,52 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Samurai Slashing: Mungkidi Challenge"
+run/main_scene="uid://i3ukxn5bulq0"
+config/features=PackedStringArray("4.6", "Mobile")
+config/icon="uid://df12i6p6qxrck"
+
+[autoload]
+
+GameData="*uid://c7ignh2lc8p7d"
+AudioManager="*uid://courvuypiei26"
+VisualManager="*uid://cmxo6m4gf3e7b"
+
+[display]
+
+window/size/viewport_width=576
+window/size/viewport_height=324
+window/stretch/mode="canvas_items"
+
+[internationalization]
+
+locale/translations=PackedStringArray("res://dictionary.eng.translation", "res://dictionary.id.translation")
+
+[layer_names]
+
+2d_physics/layer_1="world"
+2d_physics/layer_2="player"
+2d_physics/layer_3="enemy"
+2d_physics/layer_4="object"
+2d_physics/layer_5="slash"
+2d_physics/layer_6="npc"
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+common/physics_interpolation=true
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=0
+rendering_device/driver.windows="d3d12"
+renderer/rendering_method="mobile"

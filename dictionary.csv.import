@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://dup7ibkeea58s"
+
+[deps]
+
+files=["res://dictionary.eng.translation", "res://dictionary.id.translation"]
+
+source_file="res://dictionary.csv"
+dest_files=["res://dictionary.eng.translation", "res://dictionary.id.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://dcmpoa4es3vke"]
+
+[ext_resource type="Script" uid="uid://mps0a8i4f80l" path="res://scripts/cutable.gd" id="1_hg0jg"]
+[ext_resource type="Shader" uid="uid://t14rwdspfjox" path="res://assets/shaders/slash_piece.gdshader" id="2_h8q1t"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ivqcw"]
+shader = ExtResource("2_h8q1t")
+shader_parameter/cut_start = Vector2(0, 0)
+shader_parameter/cut_end = Vector2(0, 0)
+shader_parameter/keep_positive_side = true
+shader_parameter/feather = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_bnirc"]
+shader = ExtResource("2_h8q1t")
+shader_parameter/cut_start = Vector2(0, 0)
+shader_parameter/cut_end = Vector2(0, 0)
+shader_parameter/keep_positive_side = true
+shader_parameter/feather = 0.0
+
+[node name="Cutable" type="Node2D" unique_id=273069337 node_paths=PackedStringArray("slash_piece_a", "slash_piece_b")]
+scale = Vector2(0.99999994, 0.99999994)
+script = ExtResource("1_hg0jg")
+slash_piece_a = NodePath("SlashPieceA")
+slash_piece_b = NodePath("SlashPieceB")
+
+[node name="SlashPieceA" type="Sprite2D" parent="." unique_id=188576152]
+material = SubResource("ShaderMaterial_ivqcw")
+scale = Vector2(1.0000001, 1.0000001)
+
+[node name="SlashPieceB" type="Sprite2D" parent="." unique_id=1916582641]
+material = SubResource("ShaderMaterial_bnirc")
+scale = Vector2(0.9999999, 0.9999999)

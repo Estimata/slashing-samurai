@@ -1,0 +1,96 @@
+[gd_scene format=3 uid="uid://dbk6anb7dys15"]
+
+[ext_resource type="Script" uid="uid://cak0ksdu3614a" path="res://scripts/enemy.gd" id="1_twsrt"]
+[ext_resource type="AudioStream" uid="uid://c17x62qawjd14" path="res://assets/sfx/crashing through debris 11.wav" id="2_b7mtg"]
+[ext_resource type="PackedScene" uid="uid://dcmpoa4es3vke" path="res://scenes/cutable.tscn" id="2_hq4t0"]
+[ext_resource type="Texture2D" uid="uid://baw14g4ftef01" path="res://assets/sprites/BirdSprite.png" id="2_twsrt"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_twsrt"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b7mtg"]
+atlas = ExtResource("2_twsrt")
+region = Rect2(0, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bdh3x"]
+atlas = ExtResource("2_twsrt")
+region = Rect2(16, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jggmu"]
+atlas = ExtResource("2_twsrt")
+region = Rect2(32, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hrcfq"]
+atlas = ExtResource("2_twsrt")
+region = Rect2(48, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ehebh"]
+atlas = ExtResource("2_twsrt")
+region = Rect2(64, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qavic"]
+atlas = ExtResource("2_twsrt")
+region = Rect2(80, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ifiym"]
+atlas = ExtResource("2_twsrt")
+region = Rect2(96, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_21s24"]
+atlas = ExtResource("2_twsrt")
+region = Rect2(112, 16, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wujcm"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b7mtg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bdh3x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jggmu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hrcfq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ehebh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qavic")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ifiym")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_21s24")
+}],
+"loop": true,
+"name": &"fly",
+"speed": 5.0
+}]
+
+[node name="Bird" type="Area2D" unique_id=1760091549 node_paths=PackedStringArray("sprite", "cutable")]
+collision_layer = 4
+collision_mask = 0
+script = ExtResource("1_twsrt")
+type = 1
+hit_sfx = ExtResource("2_b7mtg")
+sprite = NodePath("BirdSprite")
+cutable = NodePath("Cutable")
+speed = 300
+score = 250
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=290631359]
+scale = Vector2(0.8, 0.8)
+shape = SubResource("RectangleShape2D_twsrt")
+
+[node name="BirdSprite" type="AnimatedSprite2D" parent="." unique_id=3096492]
+sprite_frames = SubResource("SpriteFrames_wujcm")
+animation = &"fly"
+autoplay = "fly"
+frame_progress = 0.9862942
+speed_scale = 2.0
+
+[node name="Cutable" parent="." unique_id=273069337 instance=ExtResource("2_hq4t0")]

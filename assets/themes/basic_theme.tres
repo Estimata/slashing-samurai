@@ -1,0 +1,7 @@
+[gd_resource type="Theme" format=3 uid="uid://dryy6atotjwva"]
+
+[ext_resource type="FontFile" uid="uid://dkca8a75ff0di" path="res://assets/fonts/PressStart2P.ttf" id="1_hmw0s"]
+
+[resource]
+default_font = ExtResource("1_hmw0s")
+Label/fonts/font = ExtResource("1_hmw0s")
